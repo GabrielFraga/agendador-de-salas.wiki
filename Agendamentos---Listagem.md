@@ -2,7 +2,7 @@
 
 Essa tela lista os agendamentos cadastrados. É possível excluir e editar novos colaboradores a partir dessa tela.
 
-Para acessar acessar o guia de criação de agendamento, acesse [#Realizar Agendamento]
+Para acessar acessar o guia de criação de agendamento, acesse [Agendamentos Criação](https://github.com/GabrielFraga/agendador-de-salas/wiki/Agendamentos---Cria%C3%A7%C3%A3o)
 
 [[images/Agendamentos.png]]
 
