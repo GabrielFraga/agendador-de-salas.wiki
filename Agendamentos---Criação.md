@@ -1,6 +1,6 @@
 ### Filtragem de Salas
 
-Para adicionar um novo agendamento, usa-se a tela Salas, para filtrá-las conforme necessidade. É possível buscar as salas por quantidade de cadeiras e pela existência de computador, projetor e equipamento para vídeo chamada.
+Para adicionar um novo agendamento, usa-se a tela Salas, para filtrá-las conforme necessidade. É possível buscar as salas por quantidade de cadeiras e pela existência de computador, projetor e equipamento para vídeo chamada. Ao definir a data de agendamento e filtrar, são listadas somente as salas disponíveis no horário informado.
 
 [[images/SalasFiltroAgendamento.png]]
 
